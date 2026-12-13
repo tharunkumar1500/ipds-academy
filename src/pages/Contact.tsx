@@ -1,6 +1,6 @@
 import { useState, useEffect, type FormEvent } from 'react';
-import { CheckCircle2, MapPin, Send } from 'lucide-react';
-import { ENQUIRY_TYPES, OFFICIAL_ADDRESS } from '../data/academyData';
+import { CheckCircle2, Mail, MapPin, Phone, Send } from 'lucide-react';
+import { ENQUIRY_TYPES, OFFICIAL_ADDRESS, OFFICIAL_CONTACT } from '../data/academyData';
 
 interface ContactProps {
   defaultEnquiryType?: string;
@@ -67,16 +67,59 @@ export default function Contact({ defaultEnquiryType }: ContactProps) {
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-10">
             {/* Address Card */}
             <div className="lg:col-span-5 space-y-6">
-              <div className="bg-white rounded-2xl p-8 border border-gray-200 shadow-xs">
-                <div className="w-12 h-12 rounded-xl bg-navy text-gold flex items-center justify-center mb-5">
-                  <MapPin className="w-6 h-6" />
+              <div className="bg-white rounded-2xl p-8 border border-gray-200 shadow-xs space-y-6">
+                <div>
+                  <div className="w-12 h-12 rounded-xl bg-navy text-gold flex items-center justify-center mb-5">
+                    <MapPin className="w-6 h-6" />
+                  </div>
+                  <h2 className="text-xl font-bold text-navy mb-3">Academy Address</h2>
+                  <div className="text-sm sm:text-base text-gray-600 leading-relaxed space-y-1">
+                    <p className="font-semibold text-gray-900">{OFFICIAL_ADDRESS.name}</p>
+                    {OFFICIAL_ADDRESS.lines.map((line) => (
+                      <p key={line}>{line}</p>
+                    ))}
+                  </div>
                 </div>
-                <h2 className="text-xl font-bold text-navy mb-3">Academy Address</h2>
-                <div className="text-sm sm:text-base text-gray-600 leading-relaxed space-y-1">
-                  <p className="font-semibold text-gray-900">{OFFICIAL_ADDRESS.name}</p>
-                  {OFFICIAL_ADDRESS.lines.map((line) => (
-                    <p key={line}>{line}</p>
-                  ))}
+
+                <div className="pt-5 border-t border-gray-100 space-y-4">
+                  <div className="flex items-start gap-3">
+                    <Phone className="w-5 h-5 text-gold-dark shrink-0 mt-0.5" />
+                    <div className="text-sm sm:text-base">
+                      <p className="font-semibold text-navy">Office Number</p>
+                      <a
+                        href={`tel:${OFFICIAL_CONTACT.officeNumber.replace(/\s+/g, '')}`}
+                        className="text-gray-600 hover:text-navy transition-colors"
+                      >
+                        {OFFICIAL_CONTACT.officeNumber}
+                      </a>
+                    </div>
+                  </div>
+
+                  <div className="flex items-start gap-3">
+                    <Phone className="w-5 h-5 text-gold-dark shrink-0 mt-0.5" />
+                    <div className="text-sm sm:text-base">
+                      <p className="font-semibold text-navy">Contact Number</p>
+                      <a
+                        href={`tel:${OFFICIAL_CONTACT.contactNumber.replace(/\s+/g, '')}`}
+                        className="text-gray-600 hover:text-navy transition-colors"
+                      >
+                        {OFFICIAL_CONTACT.contactNumber}
+                      </a>
+                    </div>
+                  </div>
+
+                  <div className="flex items-start gap-3">
+                    <Mail className="w-5 h-5 text-gold-dark shrink-0 mt-0.5" />
+                    <div className="text-sm sm:text-base">
+                      <p className="font-semibold text-navy">Email</p>
+                      <a
+                        href={`mailto:${OFFICIAL_CONTACT.email}`}
+                        className="text-gray-600 hover:text-navy transition-colors break-all"
+                      >
+                        {OFFICIAL_CONTACT.email}
+                      </a>
+                    </div>
+                  </div>
                 </div>
               </div>
 

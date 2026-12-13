@@ -16,6 +16,12 @@ export const OFFICIAL_ADDRESS = {
   ],
 };
 
+export const OFFICIAL_CONTACT = {
+  officeNumber: '+91 9751597775',
+  contactNumber: '+91 9751697775',
+  email: 'Ipdsacademy.edu@gmail.com',
+};
+
 export const FOCUS_AREAS = [
   {
     title: 'Indian Constitution',

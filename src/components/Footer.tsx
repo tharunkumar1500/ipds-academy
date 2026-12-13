@@ -1,5 +1,5 @@
-import { MapPin } from 'lucide-react';
-import { OFFICIAL_ADDRESS } from '../data/academyData';
+import { Mail, MapPin, Phone } from 'lucide-react';
+import { OFFICIAL_ADDRESS, OFFICIAL_CONTACT } from '../data/academyData';
 import type { NavigateFn } from '../types';
 
 interface FooterProps {
@@ -28,13 +28,43 @@ export default function Footer({ onNavigate, onOpenLegal }: FooterProps) {
               IPDS Academy promotes constitutional awareness, democratic education and ethical
               leadership for a more informed society.
             </p>
-            <div className="flex items-start gap-2.5 text-xs text-gray-400 leading-relaxed">
-              <MapPin className="w-4 h-4 text-gold shrink-0 mt-0.5" />
-              <div>
-                <p className="font-semibold text-gray-200">{OFFICIAL_ADDRESS.name}</p>
-                {OFFICIAL_ADDRESS.lines.map((line) => (
-                  <p key={line}>{line}</p>
-                ))}
+            <div className="space-y-2.5 text-xs text-gray-400 leading-relaxed">
+              <div className="flex items-start gap-2.5">
+                <MapPin className="w-4 h-4 text-gold shrink-0 mt-0.5" />
+                <div>
+                  <p className="font-semibold text-gray-200">{OFFICIAL_ADDRESS.name}</p>
+                  {OFFICIAL_ADDRESS.lines.map((line) => (
+                    <p key={line}>{line}</p>
+                  ))}
+                </div>
+              </div>
+              <div className="flex items-center gap-2.5">
+                <Phone className="w-4 h-4 text-gold shrink-0" />
+                <span>
+                  Office:{' '}
+                  <a
+                    href={`tel:${OFFICIAL_CONTACT.officeNumber.replace(/\s+/g, '')}`}
+                    className="hover:text-gold transition-colors"
+                  >
+                    {OFFICIAL_CONTACT.officeNumber}
+                  </a>{' '}
+                  | Contact:{' '}
+                  <a
+                    href={`tel:${OFFICIAL_CONTACT.contactNumber.replace(/\s+/g, '')}`}
+                    className="hover:text-gold transition-colors"
+                  >
+                    {OFFICIAL_CONTACT.contactNumber}
+                  </a>
+                </span>
+              </div>
+              <div className="flex items-center gap-2.5">
+                <Mail className="w-4 h-4 text-gold shrink-0" />
+                <a
+                  href={`mailto:${OFFICIAL_CONTACT.email}`}
+                  className="hover:text-gold transition-colors"
+                >
+                  {OFFICIAL_CONTACT.email}
+                </a>
               </div>
             </div>
           </div>
