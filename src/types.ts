@@ -5,7 +5,6 @@ export type PageId =
   | 'programmes'
   | 'digital-learning'
   | 'research'
-  | 'impact'
   | 'initiatives'
   | 'partnerships'
   | 'contact';
@@ -31,11 +30,6 @@ export interface Programme {
   audience: string;
   objectives: string[];
   format: string;
-}
-
-export interface BeneficiaryTarget {
-  category: string;
-  target: string;
 }
 
 export interface InitiativeLevel {

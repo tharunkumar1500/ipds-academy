@@ -33,7 +33,7 @@ export default function Partnerships({ onNavigate }: PartnershipsProps) {
                   enquiryType: 'Institutional / Academic Partnership',
                 })
               }
-              className="px-7 py-3.5 rounded-lg bg-gold text-navy-dark font-semibold hover:bg-gold-dark transition-colors inline-flex items-center justify-center gap-2 cursor-pointer"
+              className="px-7 py-3.5 rounded-lg bg-lemon text-navy-dark font-semibold hover:bg-lemon-hover transition-colors inline-flex items-center justify-center gap-2 cursor-pointer"
             >
               Become a Partner
               <ArrowRight className="w-4 h-4" />

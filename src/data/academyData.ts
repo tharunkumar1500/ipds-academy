@@ -1,5 +1,4 @@
 import type {
-  BeneficiaryTarget,
   Department,
   InitiativeLevel,
   PartnershipOpportunity,
@@ -433,25 +432,6 @@ export const RESEARCH_AREAS = [
     description:
       'Understanding civic engagement, electoral awareness, and leadership aspirations among Indian youth.',
   },
-];
-
-export const BENEFICIARY_TARGETS: BeneficiaryTarget[] = [
-  { category: 'College and university students', target: '1,00,000' },
-  { category: 'Youth participants', target: '1,00,000' },
-  { category: 'Women participants', target: '50,000' },
-  { category: 'Rural community participants', target: '50,000' },
-  { category: 'Teachers and educational professionals', target: '20,000' },
-  { category: 'Civil society participants', target: '20,000' },
-  { category: 'Public administration learners', target: '10,000' },
-];
-
-export const EXPECTED_OUTCOMES = [
-  'Improved constitutional awareness among participating communities.',
-  'Better understanding of democratic institutions and processes.',
-  'Responsible democratic participation.',
-  'Increased access to educational resources in regional languages.',
-  "Youth and women's leadership education.",
-  'Independent academic research and public administration learning resources.',
 ];
 
 export const INITIATIVE_LEVELS: InitiativeLevel[] = [

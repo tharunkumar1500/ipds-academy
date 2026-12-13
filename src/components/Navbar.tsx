@@ -25,10 +25,9 @@ const DROPDOWN_GROUPS: DropdownGroup[] = [
     ],
   },
   {
-    id: 'impact-group',
-    label: 'Initiatives & Impact',
+    id: 'initiatives-group',
+    label: 'Initiatives',
     items: [
-      { page: 'impact', label: 'Our Impact' },
       { page: 'initiatives', label: 'Our Initiatives' },
       { page: 'partnerships', label: 'Partnerships' },
     ],

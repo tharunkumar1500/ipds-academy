@@ -20,7 +20,7 @@ export default function SectionTitle({
       {eyebrow && (
         <span
           className={`inline-block text-xs font-semibold uppercase tracking-widest px-3 py-1 rounded-full mb-3 ${
-            light ? 'bg-white/10 text-gold' : 'bg-gold-light text-navy'
+            light ? 'bg-white/10 text-lemon' : 'bg-lemon-soft text-navy border border-gold/30'
           }`}
         >
           {eyebrow}
@@ -34,7 +34,7 @@ export default function SectionTitle({
         {title}
       </h2>
       <div
-        className={`w-20 h-1 bg-gold rounded-full mt-4 ${isCenter ? 'mx-auto' : ''}`}
+        className={`w-20 h-1 bg-gradient-to-r from-gold to-lemon rounded-full mt-4 ${isCenter ? 'mx-auto' : ''}`}
       />
       {subtitle && (
         <p

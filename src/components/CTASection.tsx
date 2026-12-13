@@ -9,7 +9,7 @@ export default function CTASection({ onNavigate }: CTASectionProps) {
   return (
     <section className="bg-navy text-white py-16 sm:py-20">
       <div className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
-        <span className="inline-block text-xs font-semibold uppercase tracking-widest px-3 py-1 rounded-full bg-white/10 text-gold mb-4">
+        <span className="inline-block text-xs font-semibold uppercase tracking-widest px-3 py-1 rounded-full bg-white/10 text-lemon mb-4">
           Get Involved
         </span>
         <h2 className="text-2xl sm:text-3xl md:text-4xl font-bold mb-4">
@@ -25,7 +25,7 @@ export default function CTASection({ onNavigate }: CTASectionProps) {
             onClick={() =>
               onNavigate('contact', { enquiryType: 'Student / Learner Enquiry' })
             }
-            className="w-full sm:w-auto px-7 py-3.5 rounded-lg bg-gold text-navy-dark font-semibold hover:bg-gold-dark transition-colors flex items-center justify-center gap-2 cursor-pointer shadow-md"
+            className="w-full sm:w-auto px-7 py-3.5 rounded-lg bg-lemon text-navy-dark font-semibold hover:bg-lemon-hover transition-colors flex items-center justify-center gap-2 cursor-pointer shadow-md"
           >
             Become a Learner
             <ArrowRight className="w-4 h-4" />

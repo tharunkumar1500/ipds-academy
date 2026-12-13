@@ -37,12 +37,12 @@ export default function Home({ onNavigate }: HomeProps) {
         <div className="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-20 sm:py-24 lg:py-28">
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
             <div className="lg:col-span-7">
-              <span className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-white/10 border border-white/15 text-gold text-xs font-semibold uppercase tracking-wider mb-6">
+              <span className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-white/10 border border-lemon/30 text-lemon text-xs font-semibold uppercase tracking-wider mb-6">
                 Proposed National Educational Initiative
               </span>
               <h1 className="text-3xl sm:text-4xl lg:text-5xl font-bold leading-tight tracking-tight mb-6">
                 Empowering Citizens Through{' '}
-                <span className="text-gold">Political Education</span> and Democratic Leadership
+                <span className="text-lemon">Political Education</span> and Democratic Leadership
               </h1>
               <p className="text-base sm:text-lg text-gray-200 leading-relaxed max-w-2xl mb-8">
                 Building an informed, responsible and empowered society through constitutional
@@ -53,7 +53,7 @@ export default function Home({ onNavigate }: HomeProps) {
                 <button
                   type="button"
                   onClick={() => onNavigate('about')}
-                  className="px-7 py-3.5 rounded-lg bg-gold text-navy-dark font-semibold hover:bg-gold-dark transition-colors flex items-center justify-center gap-2 cursor-pointer shadow-md"
+                  className="px-7 py-3.5 rounded-lg bg-lemon text-navy-dark font-semibold hover:bg-lemon-hover transition-colors flex items-center justify-center gap-2 cursor-pointer shadow-md"
                 >
                   Explore Our Academy
                   <ArrowRight className="w-4 h-4" />
@@ -84,29 +84,29 @@ export default function Home({ onNavigate }: HomeProps) {
 
                 <div className="grid grid-cols-2 gap-4">
                   <div className="bg-white/5 rounded-xl p-4 border border-white/10">
-                    <p className="text-2xl font-bold text-gold">8</p>
+                    <p className="text-2xl font-bold text-lemon">8</p>
                     <p className="text-xs text-gray-200 mt-1">Proposed Academic Departments</p>
                   </div>
                   <div className="bg-white/5 rounded-xl p-4 border border-white/10">
-                    <p className="text-2xl font-bold text-gold">8</p>
+                    <p className="text-2xl font-bold text-lemon">8</p>
                     <p className="text-xs text-gray-200 mt-1">Educational Programmes</p>
                   </div>
                   <div className="bg-white/5 rounded-xl p-4 border border-white/10">
-                    <p className="text-2xl font-bold text-gold">3,50,000</p>
+                    <p className="text-2xl font-bold text-lemon">3,50,000</p>
                     <p className="text-xs text-gray-200 mt-1">Proposed 5-Year Target Learners</p>
                   </div>
                   <div className="bg-white/5 rounded-xl p-4 border border-white/10">
-                    <p className="text-2xl font-bold text-gold">3 Tiers</p>
+                    <p className="text-2xl font-bold text-lemon">3 Tiers</p>
                     <p className="text-xs text-gray-200 mt-1">National, State & District Network</p>
                   </div>
                 </div>
 
                 <button
                   type="button"
-                  onClick={() => onNavigate('impact')}
+                  onClick={() => onNavigate('initiatives')}
                   className="mt-5 w-full py-2.5 px-4 rounded-lg bg-white/10 hover:bg-white/15 text-sm font-medium text-white flex items-center justify-center gap-2 transition-colors cursor-pointer"
                 >
-                  View Proposed Five-Year Targets
+                  View Our Proposed Initiatives
                   <ArrowRight className="w-4 h-4 text-gold" />
                 </button>
               </div>
@@ -173,7 +173,7 @@ export default function Home({ onNavigate }: HomeProps) {
                 key={area.title}
                 className="bg-white rounded-2xl p-7 border border-gray-200/80 shadow-xs hover:shadow-md transition-shadow"
               >
-                <div className="w-12 h-12 rounded-xl bg-gold-light flex items-center justify-center mb-5">
+                <div className="w-12 h-12 rounded-xl bg-lemon-soft border border-gold/25 flex items-center justify-center mb-5">
                   {FOCUS_ICONS[idx]}
                 </div>
                 <h3 className="text-lg font-bold text-navy mb-2">{area.title}</h3>

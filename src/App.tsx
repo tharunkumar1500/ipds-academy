@@ -7,7 +7,6 @@ import Academics from './pages/Academics';
 import Contact from './pages/Contact';
 import DigitalLearning from './pages/DigitalLearning';
 import Home from './pages/Home';
-import Impact from './pages/Impact';
 import Initiatives from './pages/Initiatives';
 import Partnerships from './pages/Partnerships';
 import Programmes from './pages/Programmes';
@@ -21,7 +20,6 @@ const VALID_PAGES: PageId[] = [
   'programmes',
   'digital-learning',
   'research',
-  'impact',
   'initiatives',
   'partnerships',
   'contact',
@@ -66,8 +64,6 @@ export default function App() {
         return <DigitalLearning onNavigate={handleNavigate} />;
       case 'research':
         return <Research onNavigate={handleNavigate} />;
-      case 'impact':
-        return <Impact onNavigate={handleNavigate} />;
       case 'initiatives':
         return <Initiatives onNavigate={handleNavigate} />;
       case 'partnerships':
