@@ -4,7 +4,13 @@
     <meta charset="UTF-8" />
     <link rel="icon" type="image/jpeg" href="/favicon.jpg" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>IPDS Academy</title>
+    <title>IPDS Academy | Political Education & Democratic Leadership</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Poppins:wght@600;700;800&display=swap"
+      rel="stylesheet"
+    />
     <style>
       #initial-loader {
         position: fixed;
@@ -18,30 +24,27 @@
         align-items: center;
         background-color: #ffffff;
         z-index: 9999;
-        font-family: sans-serif;
+        font-family: 'Inter', sans-serif;
       }
       .spinner {
-        width: 50px;
-        height: 50px;
-        border: 5px solid #f3f4f6;
-        border-top: 5px solid #f97316;
+        width: 48px;
+        height: 48px;
+        border: 4px solid #f2f4f7;
+        border-top: 4px solid #17365d;
+        border-right: 4px solid #d5a43b;
         border-radius: 50%;
         animation: spin 1s linear infinite;
         margin-bottom: 1rem;
       }
       .loader-text {
-        color: #f97316;
-        font-weight: bold;
-        letter-spacing: 1px;
-        animation: pulse 1.5s ease-in-out infinite;
+        color: #17365d;
+        font-weight: 700;
+        letter-spacing: 1.5px;
+        font-size: 0.95rem;
       }
       @keyframes spin {
         0% { transform: rotate(0deg); }
         100% { transform: rotate(360deg); }
-      }
-      @keyframes pulse {
-        0%, 100% { opacity: 1; }
-        50% { opacity: 0.5; }
       }
     </style>
   </head>
