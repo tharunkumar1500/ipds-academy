@@ -5,6 +5,7 @@ export type PageId =
   | 'programmes'
   | 'digital-learning'
   | 'research'
+  | 'skill-development'
   | 'initiatives'
   | 'partnerships'
   | 'contact';

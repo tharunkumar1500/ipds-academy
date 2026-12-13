@@ -12,6 +12,7 @@ import {
 } from 'lucide-react';
 import CTASection from '../components/CTASection';
 import SectionTitle from '../components/SectionTitle';
+import WhatIsIpdsSection from '../components/WhatIsIpdsSection';
 import { FOCUS_AREAS, NATIONAL_MISSION_PILLARS } from '../data/academyData';
 import type { NavigateFn } from '../types';
 
@@ -38,7 +39,7 @@ export default function Home({ onNavigate }: HomeProps) {
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
             <div className="lg:col-span-7">
               <span className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-white/10 border border-lemon/30 text-lemon text-xs font-semibold uppercase tracking-wider mb-6">
-                Proposed National Educational Initiative
+                An Educational Trust • National Educational Initiative
               </span>
               <h1 className="text-3xl sm:text-4xl lg:text-5xl font-bold leading-tight tracking-tight mb-6">
                 Empowering Citizens Through{' '}
@@ -114,6 +115,9 @@ export default function Home({ onNavigate }: HomeProps) {
           </div>
         </div>
       </section>
+
+      {/* What Is IPDS Academy, Core Missions & Motto */}
+      <WhatIsIpdsSection />
 
       {/* About IPDS Academy */}
       <section className="py-16 sm:py-20 bg-white">

@@ -11,6 +11,7 @@ import Initiatives from './pages/Initiatives';
 import Partnerships from './pages/Partnerships';
 import Programmes from './pages/Programmes';
 import Research from './pages/Research';
+import SkillDevelopment from './pages/SkillDevelopment';
 import type { NavigateOptions, PageId } from './types';
 
 const VALID_PAGES: PageId[] = [
@@ -20,6 +21,7 @@ const VALID_PAGES: PageId[] = [
   'programmes',
   'digital-learning',
   'research',
+  'skill-development',
   'initiatives',
   'partnerships',
   'contact',
@@ -64,6 +66,8 @@ export default function App() {
         return <DigitalLearning onNavigate={handleNavigate} />;
       case 'research':
         return <Research onNavigate={handleNavigate} />;
+      case 'skill-development':
+        return <SkillDevelopment onNavigate={handleNavigate} />;
       case 'initiatives':
         return <Initiatives onNavigate={handleNavigate} />;
       case 'partnerships':

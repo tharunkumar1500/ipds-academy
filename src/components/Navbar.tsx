@@ -80,8 +80,8 @@ export default function Navbar({ currentPage, onNavigate }: NavbarProps) {
               <span className="block font-heading text-lg sm:text-xl font-bold text-navy tracking-tight leading-none group-hover:text-navy-light transition-colors">
                 IPDS ACADEMY
               </span>
-              <span className="hidden sm:block text-[11px] font-medium text-gray-500 tracking-wide mt-0.5">
-                Political Education & Democratic Leadership
+              <span className="block text-[11px] font-semibold text-gold-dark tracking-wide mt-0.5">
+                An Educational Trust
               </span>
             </div>
           </button>
@@ -110,6 +110,18 @@ export default function Navbar({ currentPage, onNavigate }: NavbarProps) {
               }`}
             >
               About Us
+            </button>
+
+            <button
+              type="button"
+              onClick={() => handleSelect('skill-development')}
+              className={`px-3.5 py-2 rounded-lg text-sm font-medium transition-colors cursor-pointer ${
+                currentPage === 'skill-development'
+                  ? 'text-navy bg-surface font-semibold'
+                  : 'text-gray-700 hover:text-navy hover:bg-surface/60'
+              }`}
+            >
+              Skill Development
             </button>
 
             {DROPDOWN_GROUPS.map((group) => {
@@ -198,6 +210,17 @@ export default function Navbar({ currentPage, onNavigate }: NavbarProps) {
               }`}
             >
               About Us
+            </button>
+            <button
+              type="button"
+              onClick={() => handleSelect('skill-development')}
+              className={`block w-full text-left px-3 py-2.5 rounded-lg text-sm font-medium ${
+                currentPage === 'skill-development'
+                  ? 'bg-surface text-navy font-semibold'
+                  : 'text-gray-700'
+              }`}
+            >
+              Skill Development
             </button>
 
             {DROPDOWN_GROUPS.map((group) => (

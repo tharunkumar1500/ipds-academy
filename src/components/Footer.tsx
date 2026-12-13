@@ -20,9 +20,14 @@ export default function Footer({ onNavigate, onOpenLegal }: FooterProps) {
                 alt="IPDS Academy Logo"
                 className="h-12 w-auto rounded-lg object-contain bg-white p-0.5 shadow-xs"
               />
-              <span className="font-heading text-xl font-bold text-white tracking-tight">
-                IPDS ACADEMY
-              </span>
+              <div>
+                <span className="block font-heading text-xl font-bold text-white tracking-tight leading-none">
+                  IPDS ACADEMY
+                </span>
+                <span className="block text-xs font-semibold text-lemon tracking-wide mt-1">
+                  An Educational Trust
+                </span>
+              </div>
             </div>
             <p className="text-sm text-gray-300 leading-relaxed mb-5">
               IPDS Academy promotes constitutional awareness, democratic education and ethical
@@ -136,6 +141,15 @@ export default function Footer({ onNavigate, onOpenLegal }: FooterProps) {
                   className="hover:text-gold transition-colors cursor-pointer"
                 >
                   Programmes
+                </button>
+              </li>
+              <li>
+                <button
+                  type="button"
+                  onClick={() => onNavigate('skill-development')}
+                  className="hover:text-gold transition-colors cursor-pointer"
+                >
+                  Skill Development
                 </button>
               </li>
             </ul>

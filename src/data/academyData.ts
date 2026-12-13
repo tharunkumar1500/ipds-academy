@@ -21,6 +21,48 @@ export const OFFICIAL_CONTACT = {
   email: 'Ipdsacademy.edu@gmail.com',
 };
 
+export const WHAT_IS_IPDS = {
+  heading: 'What Is IPDS Academy?',
+  lead: 'IPDS Academy is an initiative dedicated to educating, empowering and guiding young people towards a better future and a responsible society.',
+  body: 'Our vision goes beyond education and employment. We believe every youngster should have access to education, opportunities to build a career, awareness of environmental protection and knowledge of politics and democracy.',
+  mottoTitle: 'EDUCATE • EMPLOY • PROTECT • EMPOWER',
+  mottoPoints: [
+    'Educate every youngster.',
+    'Create employment opportunities for everyone.',
+    'Protect our environment and natural resources.',
+    'Empower every youngster with political and democratic knowledge.',
+  ],
+  visionLine:
+    'An Educated, Employed, Environmentally Responsible and Politically Aware Society.',
+};
+
+export const FOUR_CORE_MISSIONS = [
+  {
+    number: '1',
+    title: 'Education for Everyone',
+    description:
+      'To promote education, skill development and knowledge among all young people, regardless of their background.',
+  },
+  {
+    number: '2',
+    title: 'Employment for Everyone',
+    description:
+      'To guide and support educated youth in accessing suitable employment opportunities and building a successful career.',
+  },
+  {
+    number: '3',
+    title: 'Protect Our Environment',
+    description:
+      'To create environmental awareness among youngsters and encourage responsible actions such as saving water, protecting trees, reducing pollution and keeping our Earth clean.',
+  },
+  {
+    number: '4',
+    title: 'Political and Democratic Awareness for Everyone',
+    description:
+      "To educate every youngster about Indian politics, the Constitution, democracy, governance, citizens' rights and responsibilities, enabling them to become informed and responsible citizens.",
+  },
+];
+
 export const FOCUS_AREAS = [
   {
     title: 'Indian Constitution',
@@ -505,10 +547,89 @@ export const PARTNERSHIP_OPPORTUNITIES: PartnershipOpportunity[] = [
 
 export const ENQUIRY_TYPES = [
   'Student / Learner Enquiry',
+  'Skill Development & Career Enquiry',
+  'Business Development & Entrepreneurship',
   'Programme Registration Interest',
   'Institutional / Academic Partnership',
   'Research Collaboration',
   'General Enquiry',
+];
+
+export const SKILL_QUALIFICATIONS = [
+  '8th Standard – Pass',
+  '10th Standard – Pass',
+  'ITI – Pass / Fail',
+  'Diploma – Pass / Fail',
+  'Any Degree – Pass / Fail',
+  'B.E. / B.Tech – Pass / Fail',
+];
+
+export const SKILL_INDUSTRIES = [
+  'Automobile Industries',
+  'Manufacturing Industries',
+  'Electrical and Electronics Industries',
+  'Mechanical Industries',
+  'Production and Assembly Units',
+  'Logistics and Warehousing',
+  'Quality Control and Inspection',
+  'Retail and Sales',
+  'Banking and Financial Services (based on eligibility)',
+  'BPO and Customer Support',
+  'Other Non-IT Industries',
+];
+
+export const SKILL_ELIGIBILITY_CRITERIA = [
+  'Educational qualification and certificate verification',
+  'Age requirements',
+  'Basic technical and practical skills',
+  'Communication skills',
+  'Job-specific eligibility requirements',
+  'Company interviews and selection procedures',
+];
+
+export const SKILL_ZERO_FEES = [
+  'Registration Fee – None',
+  'Placement Service Charge – None',
+  'Consultancy Fee – None',
+  'Hidden Charges – None',
+  'Direct / Indirect Service Charges – None',
+];
+
+export const SKILL_WHO_CAN_APPROACH = [
+  'Job-seeking youth from rural areas.',
+  'Job-seeking youth from urban areas.',
+  'ITI and Diploma holders.',
+  'Degree and Engineering graduates.',
+  'Freshers without work experience.',
+  'Candidates from economically disadvantaged backgrounds who are looking for employment.',
+  'Individuals who are actively searching for jobs.',
+];
+
+export const COMPETITIVE_EXAMS_LIST = [
+  {
+    name: 'TNPSC',
+    detail: 'State public service commission exam preparation for Tamil Nadu government services.',
+  },
+  {
+    name: 'UPSC',
+    detail: 'Structured guidance and foundation coaching for civil services examinations.',
+  },
+  {
+    name: 'Banking',
+    detail: 'Focused training in quantitative aptitude, reasoning, English, and banking awareness.',
+  },
+  {
+    name: 'Railway',
+    detail: 'Targeted preparation for RRB and railway recruitment examinations.',
+  },
+  {
+    name: 'NEET',
+    detail: 'Rigorous coaching for medical entrance examination aspirants.',
+  },
+  {
+    name: 'JEE',
+    detail: 'Concept-driven training for engineering entrance examination aspirants.',
+  },
 ];
 
 export interface LeadershipProfile {
@@ -527,13 +648,13 @@ export const LEADERSHIP_TEAM: LeadershipProfile[] = [
     image: '/images/founder.jpg',
     bio: [
       'A man with a rare combination of purpose and passion, versatility and vision, academic and applied science, truth and talent, energy and experience—an on-the-field and off-the-field leader. World History stole his heart when he was a curious child, and the Tamil language penetrated deep into his blood. Both have driven his life to excellence when addressing day-to-day affairs of regional politics. Voracious reading and natural speaking ability have placed him in diverse leadership roles.',
-      'Mentored by Loyola College Professor Mr. Rajanayagam and influenced by visionary political leaders throughout his life, he is a lawyer by profession and a politician by passion, with 21 years of experience in a major political party in Tamil Nadu. He grasped world politics and worked extensively in the field to understand every facet of local diplomacy. His unbiased political survey work under the name ‘Loyola College Karuthu Kannippu (Opinion Poll)’ from 2004 revolutionised the political campaign process, predicting outcomes nearly 95% of the time. IPDS (Indian Political Democracy Strategy) is his brainchild, born out of his tireless dedication to reviving Indian democracy at every level.',
+      'Mentored by Loyola College Professor Mr. Rajanayagam and influenced by visionary political leaders throughout his life, he is a lawyer by profession and a politician by passion, with 26 years of experience in a major political party in Tamil Nadu. He grasped world politics and worked extensively in the field to understand every facet of local diplomacy. His unbiased political survey work under the name ‘Loyola College Karuthu Kannippu (Opinion Poll)’ from 2004 revolutionised the political campaign process, predicting outcomes nearly 95% of the time. IPDS (Indian Political Democracy Strategy) is his brainchild, born out of his tireless dedication to reviving Indian democracy at every level.',
     ],
   },
   {
     name: 'S. Saranya',
     role: 'General Secretary',
-    subtitle: 'Professor • Political Activist • Social Activist',
+    subtitle: 'Trainer • Political Activist • Social Activist',
     image: '/images/general-secretary.jpg',
     bio: [
       'A dedicated teacher, political activist, and social activist with a rare combination of purpose and passion, versatility and vision, and academic dedication and field experience. Rooted in education and community service, her deep commitment to the Tamil language and social justice drives her work in addressing day-to-day affairs of regional politics and grassroots empowerment. Voracious reading, clarity of thought, and natural speaking ability have placed her in impactful leadership and mentoring roles.',
