@@ -1,7 +1,6 @@
 import {
   ArrowRight,
   Award,
-  BadgeCheck,
   BookOpen,
   Briefcase,
   Building2,
@@ -9,7 +8,6 @@ import {
   ClipboardCheck,
   Code2,
   GraduationCap,
-  ShieldCheck,
   TrendingUp,
   Users,
 } from 'lucide-react';
@@ -20,7 +18,6 @@ import {
   SKILL_INDUSTRIES,
   SKILL_QUALIFICATIONS,
   SKILL_WHO_CAN_APPROACH,
-  SKILL_ZERO_FEES,
 } from '../data/academyData';
 import type { NavigateFn } from '../types';
 
@@ -42,7 +39,7 @@ export default function SkillDevelopment({ onNavigate }: SkillDevelopmentProps) 
             IPDS Skill Development and Career Academy
           </h1>
           <p className="text-lg sm:text-xl font-semibold text-lemon mb-6">
-            From Education to Employment – Our Employment Coordination Services Are 100% Free!
+            From Education to Employment – Career Guidance &amp; Employment Coordination!
           </p>
           <p className="text-gray-200 text-base sm:text-lg max-w-3xl leading-relaxed mb-8">
             Our primary objective is to help educated young men and women from both rural and
@@ -80,8 +77,8 @@ export default function SkillDevelopment({ onNavigate }: SkillDevelopmentProps) 
           <div className="space-y-4 text-gray-600 text-base sm:text-lg leading-relaxed max-w-3xl mx-auto -mt-4">
             <p>
               IPDS Skill Development and Career Academy provides employment guidance and
-              coordination services to connect job seekers with suitable companies across Tamil
-              Nadu and various parts of India, based on their educational qualifications and
+              coordination to connect job seekers with suitable companies across Tamil Nadu
+              and various parts of India, based on their educational qualifications and
               eligibility.
             </p>
             <p className="font-medium text-navy">
@@ -164,7 +161,7 @@ export default function SkillDevelopment({ onNavigate }: SkillDevelopmentProps) 
                 </p>
                 <div className="p-4 rounded-xl bg-navy/5 border-l-4 border-navy text-sm text-gray-700">
                   <strong className="text-navy">Note:</strong> Software / IT industry job
-                  opportunities are not included in this free coordination service.
+                  opportunities are not included in this non-IT employment coordination.
                 </div>
               </div>
             </div>
@@ -172,7 +169,7 @@ export default function SkillDevelopment({ onNavigate }: SkillDevelopmentProps) 
         </div>
       </section>
 
-      {/* 3. Eligibility & 4. 100% Free Feature */}
+      {/* 3. Eligibility & 4. Who Can Approach Us */}
       <section className="py-16 sm:py-20 bg-white">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-8">
@@ -207,57 +204,13 @@ export default function SkillDevelopment({ onNavigate }: SkillDevelopmentProps) 
               </p>
             </div>
 
-            {/* 4. 100% Free Feature */}
-            <div className="bg-navy text-white rounded-2xl p-7 sm:p-8 shadow-lg">
-              <div className="w-12 h-12 rounded-xl bg-white/10 text-lemon flex items-center justify-center mb-5">
-                <ShieldCheck className="w-6 h-6" />
-              </div>
-              <span className="text-xs font-bold uppercase tracking-wider text-lemon">
-                Section 4 • Our Special Feature
-              </span>
-              <h2 className="text-2xl font-bold mt-1 mb-2">
-                100% Free Employment Service
-              </h2>
-              <p className="text-lemon font-semibold text-sm sm:text-base mb-4">
-                No Fees. No Hidden Charges. Completely Free!
-              </p>
-              <p className="text-sm text-gray-200 mb-5 leading-relaxed">
-                Candidates do not have to pay us anything for our employment coordination
-                services.
-              </p>
-
-              <ul className="space-y-2.5 mb-6">
-                {SKILL_ZERO_FEES.map((fee) => (
-                  <li
-                    key={fee}
-                    className="flex items-center gap-2.5 bg-white/5 border border-white/10 rounded-xl px-4 py-2.5 text-sm font-medium"
-                  >
-                    <BadgeCheck className="w-4 h-4 text-lemon shrink-0" />
-                    <span>{fee}</span>
-                  </li>
-                ))}
-              </ul>
-
-              <p className="text-xs sm:text-sm text-gray-200 leading-relaxed">
-                Our employment coordination services for non-IT industries are completely free of
-                charge. If any company has specific fee-related requirements, those details will
-                be communicated to candidates in advance.
-              </p>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      {/* 5. Who Can Approach Us & 6. Why Choose Us */}
-      <section className="py-16 sm:py-20 bg-surface">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <div className="grid grid-cols-1 lg:grid-cols-2 gap-8">
-            <div className="bg-white rounded-2xl p-7 sm:p-8 border border-gray-200 shadow-xs">
+            {/* 4. Who Can Approach Us */}
+            <div className="bg-surface rounded-2xl p-7 sm:p-8 border border-gray-200">
               <div className="w-12 h-12 rounded-xl bg-lemon-soft border border-gold/25 flex items-center justify-center mb-5">
                 <Users className="w-6 h-6 text-navy" />
               </div>
               <span className="text-xs font-bold uppercase tracking-wider text-gold-dark">
-                Section 5
+                Section 4
               </span>
               <h2 className="text-2xl font-bold text-navy mt-1 mb-4">Who Can Approach Us?</h2>
               <ul className="space-y-3">
@@ -269,34 +222,37 @@ export default function SkillDevelopment({ onNavigate }: SkillDevelopmentProps) 
                 ))}
               </ul>
             </div>
+          </div>
+        </div>
+      </section>
 
-            <div className="bg-white rounded-2xl p-7 sm:p-8 border border-gray-200 shadow-xs flex flex-col justify-between">
-              <div>
-                <div className="w-12 h-12 rounded-xl bg-lemon-soft border border-gold/25 flex items-center justify-center mb-5">
-                  <Award className="w-6 h-6 text-navy" />
-                </div>
-                <span className="text-xs font-bold uppercase tracking-wider text-gold-dark">
-                  Section 6
-                </span>
-                <h2 className="text-2xl font-bold text-navy mt-1 mb-4">
-                  Why Choose IPDS Skill Development and Career Academy?
-                </h2>
-                <div className="space-y-4 text-sm sm:text-base text-gray-600 leading-relaxed">
-                  <p>
-                    We help candidates identify suitable job opportunities based on their
-                    educational qualifications and share relevant recruitment information from
-                    various companies.
-                  </p>
-                  <p>
-                    Our guidance helps candidates understand the employment process and
-                    participate in company interviews and selection procedures.
-                  </p>
-                  <p className="font-semibold text-navy">
-                    We believe that every educated individual deserves an opportunity to build a
-                    better future through employment.
-                  </p>
-                </div>
-              </div>
+      {/* 5. Why Choose Us */}
+      <section className="py-16 sm:py-20 bg-surface">
+        <div className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div className="bg-white rounded-2xl p-7 sm:p-10 border border-gray-200 shadow-xs">
+            <div className="w-12 h-12 rounded-xl bg-lemon-soft border border-gold/25 flex items-center justify-center mb-5">
+              <Award className="w-6 h-6 text-navy" />
+            </div>
+            <span className="text-xs font-bold uppercase tracking-wider text-gold-dark">
+              Section 5
+            </span>
+            <h2 className="text-2xl font-bold text-navy mt-1 mb-4">
+              Why Choose IPDS Skill Development and Career Academy?
+            </h2>
+            <div className="space-y-4 text-sm sm:text-base text-gray-600 leading-relaxed">
+              <p>
+                We help candidates identify suitable job opportunities based on their
+                educational qualifications and share relevant recruitment information from
+                various companies.
+              </p>
+              <p>
+                Our guidance helps candidates understand the employment process and
+                participate in company interviews and selection procedures.
+              </p>
+              <p className="font-semibold text-navy">
+                We believe that every educated individual deserves an opportunity to build a
+                better future through employment.
+              </p>
             </div>
           </div>
         </div>
@@ -308,7 +264,7 @@ export default function SkillDevelopment({ onNavigate }: SkillDevelopmentProps) 
           <SectionTitle
             eyebrow="Training & Coaching"
             title="IT Skill Training & Competitive Exam Coaching"
-            subtitle="In addition to our free non-IT employment coordination service, IPDS Academy provides IT skill training with placement support and coaching for major competitive examinations."
+            subtitle="In addition to non-IT employment coordination, IPDS Academy provides IT skill training with placement support and coaching for major competitive examinations."
           />
 
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-8">
@@ -450,8 +406,6 @@ export default function SkillDevelopment({ onNavigate }: SkillDevelopmentProps) 
 
           <div className="flex flex-col sm:flex-row items-center justify-center gap-4 text-sm font-semibold text-lemon mb-8">
             <span>Our Mission: Employment Opportunities for Everyone!</span>
-            <span className="hidden sm:inline text-white/40">•</span>
-            <span>Our Commitment: Employment Coordination Services Are Completely Free!</span>
           </div>
 
           <button

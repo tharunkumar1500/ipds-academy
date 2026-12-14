@@ -587,14 +587,6 @@ export const SKILL_ELIGIBILITY_CRITERIA = [
   'Company interviews and selection procedures',
 ];
 
-export const SKILL_ZERO_FEES = [
-  'Registration Fee – None',
-  'Placement Service Charge – None',
-  'Consultancy Fee – None',
-  'Hidden Charges – None',
-  'Direct / Indirect Service Charges – None',
-];
-
 export const SKILL_WHO_CAN_APPROACH = [
   'Job-seeking youth from rural areas.',
   'Job-seeking youth from urban areas.',
